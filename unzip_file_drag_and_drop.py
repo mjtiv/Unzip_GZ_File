@@ -17,6 +17,10 @@ def unzip_gz_file(zipped_file_name):
     Return NONE:
 
     """
+    
+    # Verify the file has a .gz extension
+    if not zipped_file_name.endswith(".gz"):
+        raise ValueError("Error: Please provide a .gz file.")
 
     # Remove the GZ from file name
     out_file_name = zipped_file_name.removesuffix(".gz")
@@ -52,8 +56,6 @@ def main():
 
     # Keeps the Window Open Till User Closes
     input("Press Enter to close...")
-
-
 
     ##########################################################################
     ##########################################################################
